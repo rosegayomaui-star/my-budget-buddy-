@@ -1,0 +1,147 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #F0F4F8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 380px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #0d2f57;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #666;
+  font-size: 14px;
+}
+
+
+section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 16px;
+  color: #0d2f57;
+  margin-bottom: 8px;
+}
+
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+
+.primary-btn {
+  width: 100%;
+  background-color: #0d81af;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 5px;
+  transition: 0.2s;
+}
+
+.primary-btn:hover {
+  background-color: #0e3861;
+}
+
+.secondary-btn {
+  width: 100%;
+  background-color: #0d81af;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.secondary-btn:hover {
+  background-color: #0e3861;
+}
+
+.danger-btn {
+  width: 100%;
+  background-color: #E94B35;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.danger-btn:hover {
+  background-color: #b33525;
+}
+
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  background-color: #F0F4F8;
+  margin-bottom: 6px;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+
+.summary-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.summary-card {
+  background-color: #F5F7FA;
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+  flex: 1;
+  margin-right: 5px;
+}
+
+.summary-card:last-child {
+  margin-right: 0;
+}
+
+.summary-card p {
+  font-size: 12px;
+  color: #666;
+}
+
+.summary-card h3 {
+  margin: 5px 0 0 0;
+  color: #2b4c72;
+}

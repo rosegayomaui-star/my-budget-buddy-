@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Budget Buddy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4A90E2">
+  <link rel="manifest" href="Manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>My Budget Buddy</h1>
+      <p>Track your budget easily</p>
+    </header>
+
+    <section class="budget-section">
+      <h2>Set Your Spending Limit</h2>
+      <input type="number" id="budgetInput" placeholder="Enter amount" class="input-field">
+      <button class="primary-btn" onclick="setBudget()">Save Budget</button>
+    </section>
+
+    <section class="expense-section">
+      <h2>Add Expense</h2>
+      <input type="text" id="expenseName" placeholder="Expense name" class="input-field">
+      <input type="number" id="expenseAmount" placeholder="Amount" class="input-field">
+      <button class="secondary-btn" onclick="addExpense()">Add Expense</button>
+    </section>
+
+    <section class="list-section">
+      <h2>Expense List</h2>
+      <ul id="expenseList"></ul>
+    </section>
+
+    <section class="summary-section">
+      <div class="summary-card">
+        <p>Total Budget</p>
+        <h3>₱<span id="budget">0</span></h3>
+      </div>
+      <div class="summary-card">
+        <p>Total Expenses</p>
+        <h3>₱<span id="total">0</span></h3>
+      </div>
+      <div class="summary-card">
+        <p>Balance</p>
+        <h3>₱<span id="balance">0</span></h3>
+      </div>
+    </section>
+
+    <button class="danger-btn" onclick="clearAll()">Clear All</button>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("Service Worker registered"))
+        .catch(err => console.error("Service Worker failed:", err));
+    }
+  </script>
+</body>
+</html>
